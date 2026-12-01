@@ -121,11 +121,11 @@ onUnmounted(() => window.removeEventListener('scroll', handleScroll))
   <div class="workshop-facts" aria-label="Workshop at a glance">
     <dl class="container facts-grid">
       <div>
-        <dt>When</dt>
-        <dd>February 22 or 23, 2027 <small>Exact workshop day and room to be announced</small></dd>
+        <dt><i class="bi bi-calendar-event" aria-hidden="true"></i><span class="visually-hidden">When</span></dt>
+        <dd>Tuesday, February 23, 2027 <small>Room to be announced</small></dd>
       </div>
       <div>
-        <dt>Where</dt>
+        <dt><i class="bi bi-geo-alt" aria-hidden="true"></i><span class="visually-hidden">Where</span></dt>
         <dd>Montréal, Canada <small>Full-Day</small></dd>
       </div>
       <div>
@@ -143,7 +143,7 @@ onUnmounted(() => window.removeEventListener('scroll', handleScroll))
           <h2 class="section-title text-center">Program Schedule</h2>
         </div>
       </div>
-      <p class="text-center text-muted mb-4">Tentative schedule. The exact workshop day and confirmed speakers will be announced.</p>
+      <p class="text-center text-muted mb-4">Tentative schedule. Confirmed speakers will be announced.</p>
       <div class="program-list">
         <div class="program-item" v-for="item in programSchedule" :key="`${item.time}-${item.title}`">
           <div class="program-time">{{ item.time }}</div>
@@ -388,7 +388,7 @@ onUnmounted(() => window.removeEventListener('scroll', handleScroll))
     <div class="container text-center">
       <h3 class="mb-4 fw-bold text-uppercase" style="letter-spacing: 0.05em;">Agentic Software Engineering</h3>
       <p class="mb-2" style="font-size: 1.1rem;">
-        AAAI-27 Workshop &middot; Montréal, Canada &middot; February 22 or 23, 2027
+        AAAI-27 Workshop &middot; Montréal, Canada &middot; February 23, 2027
       </p>
       <p class="mb-5 mt-4" style="font-size: 1rem;">
         <strong>Contact us:</strong> <a href="mailto:hao.li@queensu.ca">hao.li@queensu.ca</a>

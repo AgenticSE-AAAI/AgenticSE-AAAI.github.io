@@ -38,7 +38,7 @@ Tentative speaker invitees are not presented as confirmed speakers.
 
 ## Remaining announcements
 
-- Confirm the exact workshop day (February 22 or 23, 2027), room, and schedule.
+- Confirm the room and schedule (workshop day: Tuesday, February 23, 2027).
 - Add confirmed speakers, program committee, and accepted papers when available.
 
 ## GitHub Pages

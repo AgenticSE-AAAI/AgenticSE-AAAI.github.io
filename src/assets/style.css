@@ -378,6 +378,12 @@ a {
   text-transform: uppercase;
 }
 
+.facts-grid dt .bi {
+  display: block;
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
 .facts-grid dd {
   margin: 0;
   color: #fff;

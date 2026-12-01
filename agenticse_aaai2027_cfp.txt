@@ -1,0 +1,54 @@
+Call for Papers for the Agentic Software Engineering Workshop, co-located with AAAI-27 in Montreal, Canada.
+
+Submission Deadline: November 20th, 2026 (AoE)
+Website: https://agenticse-aaai.github.io
+Submission Link: https://openreview.net/group?id=AAAI.org/2027/Workshop/AgenticSE
+
+The detailed Call for Papers is as follows. We look forward to your submissions!
+
+---
+
+Call for Papers - AAAI-27 Workshop on Agentic Software Engineering, co-located with the 41st AAAI Conference on Artificial Intelligence (AAAI-27).
+
+=== Description ===
+Software has emerged as the primary proving ground for agentic AI. Agentic coding systems such as Claude Code and OpenAI Codex are among the first truly autonomous agents deployed in complex, real-world environments. However, writing code is merely the entry point. Agents must also capture requirements and intent, reason over specifications and formal artifacts, validate and verify their outputs, and build, test, and maintain production and scientific software.
+
+The AAAI-27 Workshop on Agentic Software Engineering bridges the AI community with the software engineering, programming languages and formal methods, and research software engineering communities. We welcome original research, position and vision papers, reports, and preliminary results on the topics below.
+
+=== Topics of Interest ===
+- Specification, Verification, and Enforcement: Capturing intended agent behavior as specifications, invariant generation and enforcement, program analysis, and verification of agent-generated code.
+- Agents for Scientific Software: Applying agents to build, test, and maintain research software and scientific computing infrastructure.
+- Software Safety and Integrity: Supply chain security, prevention of hallucinated dependencies, and risk assessment in agent-generated code.
+- Developer-Agent Collaboration and Interaction: Interface and interaction design for agentic development tools, cognitive load, trust calibration, and AI-augmented developer workflows.
+- Architectures for Agentic Software Systems: Composition strategies, tool use, planning, memory management, and multi-agent coordination patterns.
+- Empirical Studies: Analysis of agent behavior from real-world deployments, including studies leveraging the AIDev dataset (https://huggingface.co/datasets/hao-li/AIDev).
+- Benchmarking and Evaluation: Evaluating agents on repository-level and long-horizon tasks, including fault localization and regression testing.
+- Production Operations: Monitoring, debugging, and maintaining agentic AI systems (MLOps, LLMOps, AgentOps) in production environments.
+
+=== Paper Submission ===
+- Long papers: Up to 8 pages (excluding references).
+- Short papers: Up to 4 pages (excluding references).
+- Position papers: Up to 4 pages (excluding references).
+- Format: Please use the template in the AAAI-2027 Author Kit (https://aaai.org/authorkit27/).
+- Review: All submissions are double-blind. Please anonymize your submission.
+- Proceedings: The workshop is non-archival, with no formal proceedings. Accepted papers will be listed on the workshop website.
+- Dual submission: Work under review or destined for other venues is welcome.
+- Presentation: At least one author must register and present in person (poster or oral).
+
+Submission Link: https://openreview.net/group?id=AAAI.org/2027/Workshop/AgenticSE
+
+=== Important Dates ===
+- Paper submission deadline: November 20, 2026 (11:59 PM AoE)
+- Author notification: December 2, 2026
+- Workshop day: Tuesday, February 23, 2027
+- Location: Montreal, Canada
+
+=== Organizers ===
+- Hao Li (Queen's University) <hao.li@queensu.ca>
+- Tse-Hsun (Peter) Chen (Concordia University) <peterc@encs.concordia.ca>
+- Shraddha Barke (Microsoft Research) <sbarke@microsoft.com>
+- Vani Mandava (University of Washington) <vani1@uw.edu>
+- Ahmed E. Hassan (Queen's University) <ahmed@cs.queensu.ca>
+
+For more information, visit:
+https://agenticse-aaai.github.io

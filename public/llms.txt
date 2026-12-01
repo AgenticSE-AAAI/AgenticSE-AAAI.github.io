@@ -4,7 +4,7 @@
 
 - Website: https://agenticse-aaai.github.io/
 - Location: Montréal, Canada
-- Workshop day: February 22 or 23, 2027; exact day to be announced
+- Workshop day: Tuesday, February 23, 2027
 - Paper submission deadline: November 20, 2026, 11:59 PM Anywhere on Earth (AoE)
 - Author notification: December 2, 2026
 - Long papers: up to 8 pages excluding references and appendices
