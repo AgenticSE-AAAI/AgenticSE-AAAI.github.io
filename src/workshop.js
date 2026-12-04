@@ -12,9 +12,9 @@ export const topics = [
 ]
 
 export const dates = [
-  { event: 'Paper submission deadline', date: 'November 20, 2026', day: '20', monthYear: 'November 2026', note: '11:59 PM · Anywhere on Earth', featured: true },
-  { event: 'Author notification', date: 'December 2, 2026', day: '02', monthYear: 'December 2026', note: 'Acceptance decisions announced' },
-  { event: 'Workshop day', date: 'Tuesday, February 23, 2027', day: '23', monthYear: 'February 2027', note: 'Tuesday · Full-day workshop' },
+  { event: 'Paper submission deadline', date: 'November 20, 2026', day: '20', monthYear: 'November 2026', note: '11:59 PM · Anywhere on Earth', past: true },
+  { event: 'Author notification', date: 'December 2, 2026', day: '02', monthYear: 'December 2026', note: 'Acceptance decisions announced', past: true },
+  { event: 'Workshop day', date: 'Tuesday, February 23, 2027', day: '23', monthYear: 'February 2027', note: 'Tuesday · Full-day workshop', featured: true },
 ]
 
 export const organizers = [

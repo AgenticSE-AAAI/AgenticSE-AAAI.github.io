@@ -104,13 +104,13 @@ onUnmounted(() => window.removeEventListener('scroll', handleScroll))
             Bridging artificial intelligence, software engineering, programming languages and formal methods, and research software engineering.
           </p>
           <div class="hero-actions">
-            <a href="https://openreview.net/group?id=AAAI.org/2027/Workshop/AgenticSE" target="_blank" rel="noopener noreferrer" class="btn-register hero-primary">
-              Submit Paper (OpenReview)
-            </a>
-            <a href="#submission" class="btn-register hero-secondary" @click.prevent="scrollTo('submission')">
-              Call for Papers
+            <a href="https://aaai.getregistered.net/aaai-conference-2027" target="_blank" rel="noopener noreferrer" class="btn-register hero-primary">
+              Register
             </a>
           </div>
+          <p class="hero-register-note">
+            When registering for the workshop, select <strong>Tuesday</strong> and <strong>“W40: Workshop on Agentic Software Engineering”</strong>.
+          </p>
         </div>
     </div>
     <div class="container hero-bottom">
@@ -266,7 +266,7 @@ onUnmounted(() => window.removeEventListener('scroll', handleScroll))
           <li><strong>Review:</strong> All submissions are double-blind. Please anonymize your submission.</li>
           <li><strong>Proceedings:</strong> The workshop is non-archival, with no formal proceedings. Accepted papers will be listed on this website.</li>
           <li><strong>Dual submission:</strong> Work under review or destined for other venues is welcome.</li>
-          <li><strong>Presentation:</strong> At least one author must <a href="https://aaai.getregistered.net/aaai-conference-2027" target="_blank" rel="noopener noreferrer">register</a> and present in person (poster or oral).</li>
+          <li><strong>Presentation:</strong> At least one author must <a href="https://aaai.getregistered.net/aaai-conference-2027" target="_blank" rel="noopener noreferrer">register</a> and present in person (poster or oral). When registering for the workshop, select <strong>Tuesday</strong> and <strong>“W40: Workshop on Agentic Software Engineering”</strong>.</li>
         </ul>
         <div class="submission-action">
           <a href="https://openreview.net/group?id=AAAI.org/2027/Workshop/AgenticSE" target="_blank" rel="noopener noreferrer" class="btn-register">
@@ -292,10 +292,10 @@ onUnmounted(() => window.removeEventListener('scroll', handleScroll))
     </header>
     <div class="container">
       <div class="date-cards">
-        <article v-for="d in dates" :key="d.event" class="date-card" :class="{ 'date-card-featured': d.featured }">
+        <article v-for="d in dates" :key="d.event" class="date-card" :class="{ 'date-card-featured': d.featured, 'date-card-past': d.past }">
           <h3 class="date-card-label">{{ d.event }}</h3>
-          <p class="date-card-day">{{ d.day }}</p>
-          <p class="date-card-month">{{ d.monthYear }}</p>
+          <p class="date-card-day"><s v-if="d.past">{{ d.day }}</s><template v-else>{{ d.day }}</template></p>
+          <p class="date-card-month"><s v-if="d.past">{{ d.monthYear }}</s><template v-else>{{ d.monthYear }}</template></p>
           <p class="date-card-note">{{ d.note }}</p>
         </article>
       </div>

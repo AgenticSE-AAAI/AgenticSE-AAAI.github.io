@@ -314,6 +314,7 @@ a {
 
 .hero-primary {
   color: #ffddce;
+  font-size: 1.15rem;
   background-color: rgb(20 35 51 / 58%);
   border-color: rgb(244 180 158 / 75%);
 }
@@ -322,6 +323,20 @@ a {
   color: #fff1eb;
   background-color: rgb(20 35 51 / 78%);
   border-color: #ffd0bd;
+}
+
+.hero-register-note {
+  max-width: 34rem;
+  margin: 0.9rem 0 0;
+  color: rgb(255 255 255 / 88%);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  text-shadow: 0 1px 8px rgb(5 17 32 / 45%);
+}
+
+.hero-register-note strong {
+  color: #ffddce;
+  font-weight: 600;
 }
 
 .hero-bottom {
@@ -762,6 +777,15 @@ a {
 .date-card-featured .date-card-note {
   border-color: rgb(255 255 255 / 22%);
   color: #dce4ee;
+}
+
+.date-card-past .date-card-day,
+.date-card-past .date-card-month {
+  color: var(--text-muted);
+}
+
+.date-card-past s {
+  text-decoration-thickness: 2px;
 }
 
 @media (max-width: 767px) {
