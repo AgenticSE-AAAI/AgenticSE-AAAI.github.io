@@ -3,7 +3,7 @@
 > A one-day workshop connecting artificial intelligence, software engineering, programming languages and formal methods, and research software engineering.
 
 - Website: https://agenticse-aaai.github.io/
-- Location: Montréal, Canada
+- Location: The Palais des congrès de Montréal, Montréal, Canada
 - Workshop day: Tuesday, February 23, 2027
 - Paper submission deadline: November 20, 2026, 11:59 PM Anywhere on Earth (AoE)
 - Author notification: December 2, 2026

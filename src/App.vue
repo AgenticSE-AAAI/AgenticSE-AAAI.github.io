@@ -14,7 +14,7 @@ const sections = [
   // { id: 'accepted-papers', label: 'Accepted Papers' },
   { id: 'submission', label: 'Call for Papers' },
   { id: 'dates', label: 'Dates' },
-  { id: 'reviewer', label: 'Reviewers' },
+  // { id: 'reviewer', label: 'Reviewers' },
   { id: 'organizers', label: 'Committee' },
 ]
 
@@ -122,11 +122,11 @@ onUnmounted(() => window.removeEventListener('scroll', handleScroll))
     <dl class="container facts-grid">
       <div>
         <dt><i class="bi bi-calendar-event" aria-hidden="true"></i><span class="visually-hidden">When</span></dt>
-        <dd>Tuesday, February 23, 2027 <small>Room to be announced</small></dd>
+        <dd>Tuesday, February 23, 2027 <small>Full-Day</small></dd>
       </div>
       <div>
         <dt><i class="bi bi-geo-alt" aria-hidden="true"></i><span class="visually-hidden">Where</span></dt>
-        <dd>Montréal, Canada <small>Full-Day</small></dd>
+        <dd>Palais des congrès de Montréal <small>Montréal, Canada · Room to be announced</small></dd>
       </div>
       <div>
         <dt>Co-located with</dt>
@@ -303,6 +303,7 @@ onUnmounted(() => window.removeEventListener('scroll', handleScroll))
   </section>
 
   <!-- Reviewer Self-Nomination -->
+  <!--
   <section id="reviewer" class="section section-with-heading reviewer-section" aria-labelledby="reviewer-title">
     <header class="section-heading">
       <div class="container">
@@ -317,6 +318,7 @@ onUnmounted(() => window.removeEventListener('scroll', handleScroll))
       </p>
     </div>
   </section>
+  -->
 
   <!-- Organizers -->
   <section id="organizers" class="section section-with-heading">
